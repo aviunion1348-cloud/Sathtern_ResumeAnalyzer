@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Excellent AI Engineer",
+    "file": "01_excellent_ai.txt",
+    "kind": "excellent"
+  },
+  {
+    "label": "Average student",
+    "file": "11_average_data.txt",
+    "kind": "average"
+  },
+  {
+    "label": "Poor/minimal",
+    "file": "21_poor_minimal.txt",
+    "kind": "poor"
+  },
+  {
+    "label": "Spaced ALL-CAPS format",
+    "file": "26_weird_format.txt",
+    "kind": "weird"
+  }
+]

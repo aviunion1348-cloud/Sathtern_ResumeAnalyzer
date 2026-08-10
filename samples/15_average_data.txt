@@ -1,0 +1,19 @@
+Meera Shah 5
+meera.shah@example.com | github.com/meerashah
+
+Summary
+Student interested in data science and web development.
+
+Skills
+Python, Pandas, NumPy, SQL, HTML, CSS, JavaScript, Git, Data Visualization
+
+Projects
+Student dashboard
+Built a small Flask dashboard to display class data. Used Python and SQL. Presented the result to classmates.
+
+Education
+B.Sc. Computer Science, 2023–2026
+
+Experience
+Volunteer coordinator, College club
+Helped organize events and wrote basic reports.

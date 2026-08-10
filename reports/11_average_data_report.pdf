@@ -1,0 +1,31 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 906 >>
+stream
+BT /F1 10 Tf 45 760 Td (Resume review ? AI Engineer) Tj 0 -13 Td (Overall score: 54/100) Tj 0 -13 Td () Tj 0 -13 Td (Subscores:) Tj 0 -13 Td (Skills: 7.5) Tj 0 -13 Td (Sections: 20.0) Tj 0 -13 Td (Contact: 12.0) Tj 0 -13 Td (Action Verbs: 4.0) Tj 0 -13 Td (Quantification: 7.5) Tj 0 -13 Td (Length: 3.0) Tj 0 -13 Td () Tj 0 -13 Td (Matched skills: Git, Data Visualization, CSS, HTML, JavaScript, Python, SQL, Flask, NumPy, Pandas) Tj 0 -13 Td (Missing target skills: Machine Learning, Deep Learning, PyTorch, TensorFlow, Docker, REST APIs, MLOps, Data Pipelines, Statistics, NLP, Cloud Computing) Tj 0 -13 Td () Tj 0 -13 Td (Next steps:) Tj 0 -13 Td (- Add a reachable phone number if appropriate for your region.) Tj 0 -13 Td (- Use more specific action verbs: built, analysed, designed, deployed, improved, or automated.) Tj 0 -13 Td (- Add enough concrete context; this resume is unusually short.) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1268
+%%EOF

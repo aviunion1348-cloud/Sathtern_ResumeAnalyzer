@@ -1,0 +1,27 @@
+Rohan Malik
+portfolio.candidate053@example.com | +91 90000 10053 | github.com/portfolio-candidate-053 | linkedin.com/in/portfolio-candidate-053
+
+PROFESSIONAL SUMMARY
+Fictional portfolio fixture for Backend Developer. This sample demonstrates clear evidence, scoped outcomes, and readable structure for offline resume-analysis testing.
+
+TECHNICAL SKILLS
+Python, Flask, REST APIs, SQL, PostgreSQL, Docker, Git, Communication, Testing, Documentation, Problem Solving, Accessibility
+
+EXPERIENCE
+Associate Project Contributor | Practice Studio | 2024–2026
+• Built and tested a role-relevant workflow used in 73 structured review sessions.
+• Improved a documented handoff process by 40% after collecting feedback from 4 collaborators.
+• Designed validation checks, wrote concise documentation, and presented measurable results to mentors.
+• Collaborated on a reproducible local prototype with version control and review notes.
+
+PROJECTS
+Role Evidence Dashboard
+• Developed a small project aligned with Backend Developer, tracked 36 test cases, and recorded limitations.
+Offline Portfolio Utility
+• Implemented input validation, clear errors, and a review checklist for 88 users.
+
+EDUCATION
+B.Tech / B.Sc. Computing Practice | 2022–2026 | CGPA 8.6/10
+
+CERTIFICATIONS
+Foundations of Python; Git and GitHub; Responsible Project Documentation

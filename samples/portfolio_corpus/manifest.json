@@ -1,0 +1,380 @@
+[
+  {
+    "file": "portfolio_resume_001.txt",
+    "role": "AI Engineer",
+    "score": 92,
+    "matched_skills": 15
+  },
+  {
+    "file": "portfolio_resume_002.txt",
+    "role": "Data Scientist",
+    "score": 94,
+    "matched_skills": 14
+  },
+  {
+    "file": "portfolio_resume_003.txt",
+    "role": "Web Developer",
+    "score": 91,
+    "matched_skills": 13
+  },
+  {
+    "file": "portfolio_resume_004.txt",
+    "role": "Backend Developer",
+    "score": 85,
+    "matched_skills": 12
+  },
+  {
+    "file": "portfolio_resume_005.txt",
+    "role": "Frontend Developer",
+    "score": 82,
+    "matched_skills": 12
+  },
+  {
+    "file": "portfolio_resume_006.txt",
+    "role": "Cloud Engineer",
+    "score": 97,
+    "matched_skills": 20
+  },
+  {
+    "file": "portfolio_resume_007.txt",
+    "role": "Cybersecurity Analyst",
+    "score": 94,
+    "matched_skills": 13
+  },
+  {
+    "file": "portfolio_resume_008.txt",
+    "role": "AI Engineer",
+    "score": 90,
+    "matched_skills": 14
+  },
+  {
+    "file": "portfolio_resume_009.txt",
+    "role": "Data Scientist",
+    "score": 91,
+    "matched_skills": 13
+  },
+  {
+    "file": "portfolio_resume_010.txt",
+    "role": "Web Developer",
+    "score": 88,
+    "matched_skills": 12
+  },
+  {
+    "file": "portfolio_resume_011.txt",
+    "role": "Backend Developer",
+    "score": 85,
+    "matched_skills": 12
+  },
+  {
+    "file": "portfolio_resume_012.txt",
+    "role": "Frontend Developer",
+    "score": 97,
+    "matched_skills": 17
+  },
+  {
+    "file": "portfolio_resume_013.txt",
+    "role": "Cloud Engineer",
+    "score": 94,
+    "matched_skills": 19
+  },
+  {
+    "file": "portfolio_resume_014.txt",
+    "role": "Cybersecurity Analyst",
+    "score": 94,
+    "matched_skills": 13
+  },
+  {
+    "file": "portfolio_resume_015.txt",
+    "role": "AI Engineer",
+    "score": 87,
+    "matched_skills": 13
+  },
+  {
+    "file": "portfolio_resume_016.txt",
+    "role": "Data Scientist",
+    "score": 88,
+    "matched_skills": 12
+  },
+  {
+    "file": "portfolio_resume_017.txt",
+    "role": "Web Developer",
+    "score": 85,
+    "matched_skills": 11
+  },
+  {
+    "file": "portfolio_resume_018.txt",
+    "role": "Backend Developer",
+    "score": 97,
+    "matched_skills": 16
+  },
+  {
+    "file": "portfolio_resume_019.txt",
+    "role": "Frontend Developer",
+    "score": 94,
+    "matched_skills": 16
+  },
+  {
+    "file": "portfolio_resume_020.txt",
+    "role": "Cloud Engineer",
+    "score": 91,
+    "matched_skills": 18
+  },
+  {
+    "file": "portfolio_resume_021.txt",
+    "role": "Cybersecurity Analyst",
+    "score": 91,
+    "matched_skills": 12
+  },
+  {
+    "file": "portfolio_resume_022.txt",
+    "role": "AI Engineer",
+    "score": 84,
+    "matched_skills": 12
+  },
+  {
+    "file": "portfolio_resume_023.txt",
+    "role": "Data Scientist",
+    "score": 85,
+    "matched_skills": 11
+  },
+  {
+    "file": "portfolio_resume_024.txt",
+    "role": "Web Developer",
+    "score": 97,
+    "matched_skills": 15
+  },
+  {
+    "file": "portfolio_resume_025.txt",
+    "role": "Backend Developer",
+    "score": 94,
+    "matched_skills": 15
+  },
+  {
+    "file": "portfolio_resume_026.txt",
+    "role": "Frontend Developer",
+    "score": 91,
+    "matched_skills": 15
+  },
+  {
+    "file": "portfolio_resume_027.txt",
+    "role": "Cloud Engineer",
+    "score": 91,
+    "matched_skills": 18
+  },
+  {
+    "file": "portfolio_resume_028.txt",
+    "role": "Cybersecurity Analyst",
+    "score": 88,
+    "matched_skills": 11
+  },
+  {
+    "file": "portfolio_resume_029.txt",
+    "role": "AI Engineer",
+    "score": 84,
+    "matched_skills": 12
+  },
+  {
+    "file": "portfolio_resume_030.txt",
+    "role": "Data Scientist",
+    "score": 97,
+    "matched_skills": 15
+  },
+  {
+    "file": "portfolio_resume_031.txt",
+    "role": "Web Developer",
+    "score": 94,
+    "matched_skills": 14
+  },
+  {
+    "file": "portfolio_resume_032.txt",
+    "role": "Backend Developer",
+    "score": 91,
+    "matched_skills": 14
+  },
+  {
+    "file": "portfolio_resume_033.txt",
+    "role": "Frontend Developer",
+    "score": 88,
+    "matched_skills": 14
+  },
+  {
+    "file": "portfolio_resume_034.txt",
+    "role": "Cloud Engineer",
+    "score": 88,
+    "matched_skills": 17
+  },
+  {
+    "file": "portfolio_resume_035.txt",
+    "role": "Cybersecurity Analyst",
+    "score": 85,
+    "matched_skills": 10
+  },
+  {
+    "file": "portfolio_resume_036.txt",
+    "role": "AI Engineer",
+    "score": 94,
+    "matched_skills": 16
+  },
+  {
+    "file": "portfolio_resume_037.txt",
+    "role": "Data Scientist",
+    "score": 97,
+    "matched_skills": 15
+  },
+  {
+    "file": "portfolio_resume_038.txt",
+    "role": "Web Developer",
+    "score": 94,
+    "matched_skills": 14
+  },
+  {
+    "file": "portfolio_resume_039.txt",
+    "role": "Backend Developer",
+    "score": 88,
+    "matched_skills": 13
+  },
+  {
+    "file": "portfolio_resume_040.txt",
+    "role": "Frontend Developer",
+    "score": 85,
+    "matched_skills": 13
+  },
+  {
+    "file": "portfolio_resume_041.txt",
+    "role": "Cloud Engineer",
+    "score": 85,
+    "matched_skills": 16
+  },
+  {
+    "file": "portfolio_resume_042.txt",
+    "role": "Cybersecurity Analyst",
+    "score": 97,
+    "matched_skills": 15
+  },
+  {
+    "file": "portfolio_resume_043.txt",
+    "role": "AI Engineer",
+    "score": 92,
+    "matched_skills": 15
+  },
+  {
+    "file": "portfolio_resume_044.txt",
+    "role": "Data Scientist",
+    "score": 94,
+    "matched_skills": 14
+  },
+  {
+    "file": "portfolio_resume_045.txt",
+    "role": "Web Developer",
+    "score": 91,
+    "matched_skills": 13
+  },
+  {
+    "file": "portfolio_resume_046.txt",
+    "role": "Backend Developer",
+    "score": 85,
+    "matched_skills": 12
+  },
+  {
+    "file": "portfolio_resume_047.txt",
+    "role": "Frontend Developer",
+    "score": 82,
+    "matched_skills": 12
+  },
+  {
+    "file": "portfolio_resume_048.txt",
+    "role": "Cloud Engineer",
+    "score": 97,
+    "matched_skills": 20
+  },
+  {
+    "file": "portfolio_resume_049.txt",
+    "role": "Cybersecurity Analyst",
+    "score": 94,
+    "matched_skills": 13
+  },
+  {
+    "file": "portfolio_resume_050.txt",
+    "role": "AI Engineer",
+    "score": 90,
+    "matched_skills": 14
+  },
+  {
+    "file": "portfolio_resume_051.txt",
+    "role": "Data Scientist",
+    "score": 91,
+    "matched_skills": 13
+  },
+  {
+    "file": "portfolio_resume_052.txt",
+    "role": "Web Developer",
+    "score": 88,
+    "matched_skills": 12
+  },
+  {
+    "file": "portfolio_resume_053.txt",
+    "role": "Backend Developer",
+    "score": 85,
+    "matched_skills": 12
+  },
+  {
+    "file": "portfolio_resume_054.txt",
+    "role": "Frontend Developer",
+    "score": 97,
+    "matched_skills": 17
+  },
+  {
+    "file": "portfolio_resume_055.txt",
+    "role": "Cloud Engineer",
+    "score": 94,
+    "matched_skills": 19
+  },
+  {
+    "file": "portfolio_resume_056.txt",
+    "role": "Cybersecurity Analyst",
+    "score": 94,
+    "matched_skills": 13
+  },
+  {
+    "file": "portfolio_resume_057.txt",
+    "role": "AI Engineer",
+    "score": 87,
+    "matched_skills": 13
+  },
+  {
+    "file": "portfolio_resume_058.txt",
+    "role": "Data Scientist",
+    "score": 88,
+    "matched_skills": 12
+  },
+  {
+    "file": "portfolio_resume_059.txt",
+    "role": "Web Developer",
+    "score": 85,
+    "matched_skills": 11
+  },
+  {
+    "file": "portfolio_resume_060.txt",
+    "role": "Backend Developer",
+    "score": 97,
+    "matched_skills": 16
+  },
+  {
+    "file": "portfolio_resume_061.txt",
+    "role": "Frontend Developer",
+    "score": 94,
+    "matched_skills": 16
+  },
+  {
+    "file": "portfolio_resume_062.txt",
+    "role": "Cloud Engineer",
+    "score": 91,
+    "matched_skills": 18
+  },
+  {
+    "file": "portfolio_resume_063.txt",
+    "role": "Cybersecurity Analyst",
+    "score": 91,
+    "matched_skills": 12
+  }
+]

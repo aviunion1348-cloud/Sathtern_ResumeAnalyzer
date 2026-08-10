@@ -1,0 +1,27 @@
+Kabir Nair
+portfolio.candidate031@example.com | +91 90000 10031 | github.com/portfolio-candidate-031 | linkedin.com/in/portfolio-candidate-031
+
+PROFESSIONAL SUMMARY
+Fictional portfolio fixture for Web Developer. This sample demonstrates clear evidence, scoped outcomes, and readable structure for offline resume-analysis testing.
+
+TECHNICAL SKILLS
+HTML, CSS, JavaScript, Python, Flask, REST APIs, Git, SQL, React, Accessibility, Testing, Communication, Documentation, Problem Solving
+
+EXPERIENCE
+Associate Project Contributor | Practice Studio | 2024–2026
+• Built and tested a role-relevant workflow used in 51 structured review sessions.
+• Improved a documented handoff process by 18% after collecting feedback from 4 collaborators.
+• Designed validation checks, wrote concise documentation, and presented measurable results to mentors.
+• Collaborated on a reproducible local prototype with version control and review notes.
+
+PROJECTS
+Role Evidence Dashboard
+• Developed a small project aligned with Web Developer, tracked 14 test cases, and recorded limitations.
+Offline Portfolio Utility
+• Implemented input validation, clear errors, and a review checklist for 66 users.
+
+EDUCATION
+B.Tech / B.Sc. Computing Practice | 2022–2026 | CGPA 8.8/10
+
+CERTIFICATIONS
+Foundations of Python; Git and GitHub; Responsible Project Documentation

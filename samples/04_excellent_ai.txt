@@ -1,0 +1,28 @@
+Aarav Mehta 4
+Delhi, India | aarav.mehta@example.com | +91 98765 43210 | https://github.com/aaravmehta | linkedin.com/in/aaravmehta
+
+PROFESSIONAL SUMMARY
+AI Engineer with hands-on experience building reliable Python data products, evaluating machine-learning models, and explaining trade-offs to stakeholders. Coming from a C systems background, I now focus on practical AI engineering with careful testing and documentation.
+
+TECHNICAL SKILLS
+Python, SQL, Machine Learning, Deep Learning, PyTorch, TensorFlow, Pandas, NumPy, scikit-learn, NLP, Statistics, Data Pipelines, Docker, Git, Flask, REST APIs, MLOps, Cloud Computing, Testing, Data Visualization, Jupyter, Linux, AWS, Communication.
+
+EXPERIENCE
+AI Engineering Intern | Learning Lab | 2025
+• Built a Flask service that analysed 12,830 support messages and returned explainable labels in under 300 ms.
+• Developed and tested a Python data pipeline, reducing manual spreadsheet cleaning by 42%.
+• Evaluated model quality with held-out samples, documented failure cases, and improved precision from 78% to 91%.
+• Collaborated with 4 peers to deploy Dockerized services and present weekly evidence to mentors.
+
+PROJECTS
+Offline Resume Analyzer | Python, Flask, NLP
+• Designed a local resume review tool with PDF/DOCX/TXT extraction, 1,200 skills, and a downloadable report.
+• Implemented defensive input limits and 35 automated acceptance checks.
+Sentiment Calibration Toolkit | Python, Statistics
+• Created a 50,000-row evaluation workflow and tested negation, contrast, emoji, and mixed reviews.
+
+EDUCATION
+B.Tech, Computer Science | 2022–2026 | CGPA 8.7/10
+
+CERTIFICATIONS
+AWS Cloud Practitioner preparation; Python for Data Analysis; Git and GitHub Foundations

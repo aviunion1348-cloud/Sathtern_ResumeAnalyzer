@@ -1,0 +1,19 @@
+RAHUL   KUMAR 5    🚀
+rahul.kumar@example.com    +91 (98111) 22334    github.com/rahulk
+
+P R O F I L E
+Practical developer with experience turning messy text into useful local tools.
+
+T E C H N I C A L   S K I L L S
+PYTHON | FLASK | SQL | PANDAS | NUMPY | GIT | DOCKER | REST APIS | HTML | CSS | JAVASCRIPT | ACCESSIBILITY
+
+P R O J E C T S
+Resume Reader — Built a text extraction workflow. Tested 18 malformed files and documented recovery steps.
+Data Dashboard — Developed charts for 2,400 rows and improved report preparation by 30%.
+
+E X P E R I E N C E
+Student Developer | 2024–2025
+Implemented features, fixed bugs, collaborated with 3 teammates, and presented outcomes.
+
+E D U C A T I O N
+Diploma in Software Development | 2022–2025

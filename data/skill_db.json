@@ -1,0 +1,8312 @@
+[
+  {
+    "name": "Python",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "JavaScript",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "TypeScript",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Java",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "C++",
+    "category": "Programming Languages",
+    "aliases": [
+      "cpp"
+    ]
+  },
+  {
+    "name": "C#",
+    "category": "Programming Languages",
+    "aliases": [
+      "csharp"
+    ]
+  },
+  {
+    "name": "Go",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Rust",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "R",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "MATLAB",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Kotlin",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Swift",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PHP",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Ruby",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Scala",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SQL",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Bash",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PowerShell",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "HTML",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "CSS",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SAS",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Julia",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Dart",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Lua",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Perl",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Machine Learning",
+    "category": "Data & AI",
+    "aliases": [
+      "ML"
+    ]
+  },
+  {
+    "name": "Deep Learning",
+    "category": "Data & AI",
+    "aliases": [
+      "DL"
+    ]
+  },
+  {
+    "name": "NLP",
+    "category": "Data & AI",
+    "aliases": [
+      "natural language processing"
+    ]
+  },
+  {
+    "name": "Computer Vision",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Statistics",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Experiment Design",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Cleaning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Visualization",
+    "category": "Data & AI",
+    "aliases": [
+      "data visualisation"
+    ]
+  },
+  {
+    "name": "Data Pipelines",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Feature Engineering",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Model Evaluation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Time Series",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Recommender Systems",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Prompt Engineering",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Generative AI",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "A/B Testing",
+    "category": "Data & AI",
+    "aliases": [
+      "ab testing"
+    ]
+  },
+  {
+    "name": "Data Governance",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Warehousing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ETL",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ELT",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Business Intelligence",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Analytics",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Forecasting",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Causal Inference",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Bayesian Statistics",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "NumPy",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pandas",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "scikit-learn",
+    "category": "Python Ecosystem",
+    "aliases": [
+      "sklearn"
+    ]
+  },
+  {
+    "name": "PyTorch",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "TensorFlow",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Keras",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Flask",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Django",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "FastAPI",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Jupyter",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pytest",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Requests",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "SQLAlchemy",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pydantic",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Celery",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Beautiful Soup",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Selenium",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Streamlit",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Plotly",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Matplotlib",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Seaborn",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "OpenCV",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "spaCy",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "NLTK",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "LangChain",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "React",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Vue",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Angular",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Node.js",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Express",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Next.js",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Svelte",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "REST APIs",
+    "category": "Web Development",
+    "aliases": [
+      "REST API"
+    ]
+  },
+  {
+    "name": "GraphQL",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "WebSockets",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Responsive Design",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Accessibility",
+    "category": "Web Development",
+    "aliases": [
+      "a11y"
+    ]
+  },
+  {
+    "name": "Web Performance",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "API Design",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Authentication",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "OAuth",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "JSON",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "HTTP",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "CSS Grid",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Tailwind CSS",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Bootstrap",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Figma",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Design Systems",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "State Management",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Progressive Web Apps",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "PostgreSQL",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MySQL",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "SQLite",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MongoDB",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Redis",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Elasticsearch",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "DynamoDB",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Snowflake",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "BigQuery",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Oracle Database",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Microsoft SQL Server",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Cassandra",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Neo4j",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Design",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Query Optimization",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Modeling",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Caching",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Migration",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Backup Recovery",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "AWS",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Azure",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Google Cloud",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Docker",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Kubernetes",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Terraform",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "CI/CD",
+    "category": "Cloud & DevOps",
+    "aliases": [
+      "continuous integration"
+    ]
+  },
+  {
+    "name": "Git",
+    "category": "Cloud & DevOps",
+    "aliases": [
+      "GitHub"
+    ]
+  },
+  {
+    "name": "GitHub Actions",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "GitLab CI",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Jenkins",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Linux",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Networking",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Monitoring",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Logging",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Infrastructure as Code",
+    "category": "Cloud & DevOps",
+    "aliases": [
+      "IaC"
+    ]
+  },
+  {
+    "name": "Nginx",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Apache",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Load Balancing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Serverless",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Cloud Computing",
+    "category": "Cloud & DevOps",
+    "aliases": [
+      "cloud"
+    ]
+  },
+  {
+    "name": "Cloud Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Ansible",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Helm",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Argo CD",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "OWASP",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Cryptography",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SIEM",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Incident Response",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Vulnerability Assessment",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Threat Modeling",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Penetration Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Secure Coding",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Identity Access Management",
+    "category": "Security",
+    "aliases": [
+      "IAM"
+    ]
+  },
+  {
+    "name": "Zero Trust",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Risk Assessment",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Application Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Network Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Security Auditing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Compliance",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "GDPR",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "ISO 27001",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SOC 2",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Communication",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Technical Writing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Agile",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Scrum",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Project Management",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Stakeholder Management",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Requirements Analysis",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "User Research",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Problem Solving",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Code Review",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Debugging",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Leadership",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Mentoring",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Presentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Collaboration",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Time Management",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Product Strategy",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Quality Assurance",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Python Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Python Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Python Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Python Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Python Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Python Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Python Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Python Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "JavaScript Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "JavaScript Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "JavaScript Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "JavaScript Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "JavaScript Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "JavaScript Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "JavaScript Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "JavaScript Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "TypeScript Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "TypeScript Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "TypeScript Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "TypeScript Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "TypeScript Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "TypeScript Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "TypeScript Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "TypeScript Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Java Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Java Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Java Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Java Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Java Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Java Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Java Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Java Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "C++ Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "C++ Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "C++ Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "C++ Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "C++ Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "C++ Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "C++ Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "C++ Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "C# Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "C# Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "C# Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "C# Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "C# Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "C# Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "C# Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "C# Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Go Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Go Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Go Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Go Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Go Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Go Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Go Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Go Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Rust Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Rust Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Rust Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Rust Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Rust Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Rust Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Rust Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Rust Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "R Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "R Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "R Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "R Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "R Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "R Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "R Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "R Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "MATLAB Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "MATLAB Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "MATLAB Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "MATLAB Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "MATLAB Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "MATLAB Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "MATLAB Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "MATLAB Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Kotlin Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Kotlin Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Kotlin Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Kotlin Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Kotlin Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Kotlin Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Kotlin Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Kotlin Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Swift Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Swift Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Swift Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Swift Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Swift Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Swift Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Swift Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Swift Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PHP Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PHP Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PHP Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PHP Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PHP Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PHP Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PHP Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PHP Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Ruby Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Ruby Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Ruby Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Ruby Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Ruby Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Ruby Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Ruby Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Ruby Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Scala Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Scala Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Scala Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Scala Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Scala Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Scala Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Scala Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Scala Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SQL Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SQL Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SQL Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SQL Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SQL Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SQL Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SQL Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SQL Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Bash Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Bash Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Bash Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Bash Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Bash Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Bash Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Bash Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Bash Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PowerShell Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PowerShell Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PowerShell Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PowerShell Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PowerShell Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PowerShell Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PowerShell Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "PowerShell Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "HTML Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "HTML Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "HTML Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "HTML Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "HTML Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "HTML Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "HTML Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "HTML Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "CSS Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "CSS Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "CSS Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "CSS Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "CSS Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "CSS Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "CSS Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "CSS Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SAS Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SAS Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SAS Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SAS Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SAS Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SAS Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SAS Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "SAS Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Julia Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Julia Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Julia Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Julia Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Julia Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Julia Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Julia Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Julia Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Dart Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Dart Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Dart Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Dart Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Dart Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Dart Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Dart Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Dart Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Lua Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Lua Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Lua Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Lua Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Lua Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Lua Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Lua Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Lua Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Perl Fundamentals",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Perl Implementation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Perl Testing",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Perl Performance Tuning",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Perl Security",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Perl Automation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Perl Production Operations",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Perl Documentation",
+    "category": "Programming Languages",
+    "aliases": []
+  },
+  {
+    "name": "Machine Learning Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Machine Learning Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Machine Learning Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Machine Learning Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Machine Learning Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Machine Learning Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Machine Learning Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Machine Learning Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Deep Learning Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Deep Learning Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Deep Learning Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Deep Learning Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Deep Learning Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Deep Learning Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Deep Learning Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Deep Learning Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "NLP Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "NLP Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "NLP Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "NLP Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "NLP Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "NLP Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "NLP Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "NLP Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Computer Vision Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Computer Vision Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Computer Vision Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Computer Vision Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Computer Vision Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Computer Vision Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Computer Vision Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Computer Vision Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Statistics Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Statistics Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Statistics Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Statistics Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Statistics Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Statistics Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Statistics Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Statistics Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Experiment Design Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Experiment Design Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Experiment Design Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Experiment Design Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Experiment Design Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Experiment Design Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Experiment Design Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Experiment Design Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Cleaning Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Cleaning Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Cleaning Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Cleaning Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Cleaning Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Cleaning Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Cleaning Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Cleaning Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Visualization Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Visualization Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Visualization Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Visualization Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Visualization Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Visualization Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Visualization Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Visualization Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Pipelines Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Pipelines Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Pipelines Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Pipelines Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Pipelines Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Pipelines Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Pipelines Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Pipelines Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Feature Engineering Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Feature Engineering Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Feature Engineering Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Feature Engineering Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Feature Engineering Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Feature Engineering Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Feature Engineering Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Feature Engineering Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Model Evaluation Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Model Evaluation Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Model Evaluation Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Model Evaluation Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Model Evaluation Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Model Evaluation Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Model Evaluation Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Model Evaluation Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Time Series Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Time Series Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Time Series Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Time Series Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Time Series Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Time Series Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Time Series Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Time Series Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Recommender Systems Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Recommender Systems Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Recommender Systems Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Recommender Systems Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Recommender Systems Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Recommender Systems Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Recommender Systems Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Recommender Systems Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Prompt Engineering Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Prompt Engineering Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Prompt Engineering Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Prompt Engineering Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Prompt Engineering Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Prompt Engineering Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Prompt Engineering Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Prompt Engineering Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Generative AI Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Generative AI Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Generative AI Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Generative AI Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Generative AI Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Generative AI Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Generative AI Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Generative AI Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "A/B Testing Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "A/B Testing Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "A/B Testing Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "A/B Testing Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "A/B Testing Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "A/B Testing Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "A/B Testing Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "A/B Testing Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Governance Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Governance Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Governance Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Governance Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Governance Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Governance Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Governance Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Governance Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Warehousing Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Warehousing Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Warehousing Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Warehousing Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Warehousing Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Warehousing Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Warehousing Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Data Warehousing Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ETL Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ETL Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ETL Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ETL Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ETL Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ETL Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ETL Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ETL Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ELT Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ELT Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ELT Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ELT Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ELT Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ELT Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ELT Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "ELT Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Business Intelligence Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Business Intelligence Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Business Intelligence Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Business Intelligence Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Business Intelligence Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Business Intelligence Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Business Intelligence Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Business Intelligence Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Analytics Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Analytics Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Analytics Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Analytics Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Analytics Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Analytics Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Analytics Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Analytics Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Forecasting Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Forecasting Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Forecasting Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Forecasting Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Forecasting Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Forecasting Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Forecasting Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Forecasting Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Causal Inference Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Causal Inference Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Causal Inference Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Causal Inference Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Causal Inference Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Causal Inference Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Causal Inference Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Causal Inference Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Bayesian Statistics Fundamentals",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Bayesian Statistics Implementation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Bayesian Statistics Testing",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Bayesian Statistics Performance Tuning",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Bayesian Statistics Security",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Bayesian Statistics Automation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Bayesian Statistics Production Operations",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "Bayesian Statistics Documentation",
+    "category": "Data & AI",
+    "aliases": []
+  },
+  {
+    "name": "NumPy Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "NumPy Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "NumPy Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "NumPy Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "NumPy Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "NumPy Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "NumPy Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "NumPy Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pandas Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pandas Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pandas Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pandas Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pandas Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pandas Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pandas Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pandas Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "scikit-learn Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "scikit-learn Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "scikit-learn Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "scikit-learn Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "scikit-learn Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "scikit-learn Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "scikit-learn Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "scikit-learn Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "PyTorch Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "PyTorch Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "PyTorch Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "PyTorch Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "PyTorch Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "PyTorch Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "PyTorch Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "PyTorch Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "TensorFlow Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "TensorFlow Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "TensorFlow Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "TensorFlow Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "TensorFlow Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "TensorFlow Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "TensorFlow Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "TensorFlow Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Keras Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Keras Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Keras Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Keras Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Keras Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Keras Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Keras Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Keras Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Flask Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Flask Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Flask Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Flask Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Flask Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Flask Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Flask Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Flask Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Django Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Django Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Django Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Django Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Django Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Django Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Django Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Django Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "FastAPI Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "FastAPI Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "FastAPI Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "FastAPI Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "FastAPI Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "FastAPI Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "FastAPI Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "FastAPI Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Jupyter Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Jupyter Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Jupyter Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Jupyter Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Jupyter Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Jupyter Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Jupyter Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Jupyter Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pytest Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pytest Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pytest Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pytest Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pytest Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pytest Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pytest Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pytest Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Requests Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Requests Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Requests Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Requests Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Requests Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Requests Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Requests Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Requests Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "SQLAlchemy Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "SQLAlchemy Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "SQLAlchemy Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "SQLAlchemy Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "SQLAlchemy Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "SQLAlchemy Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "SQLAlchemy Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "SQLAlchemy Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pydantic Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pydantic Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pydantic Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pydantic Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pydantic Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pydantic Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pydantic Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Pydantic Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Celery Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Celery Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Celery Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Celery Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Celery Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Celery Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Celery Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Celery Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Beautiful Soup Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Beautiful Soup Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Beautiful Soup Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Beautiful Soup Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Beautiful Soup Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Beautiful Soup Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Beautiful Soup Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Beautiful Soup Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Selenium Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Selenium Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Selenium Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Selenium Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Selenium Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Selenium Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Selenium Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Selenium Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Streamlit Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Streamlit Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Streamlit Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Streamlit Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Streamlit Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Streamlit Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Streamlit Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Streamlit Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Plotly Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Plotly Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Plotly Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Plotly Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Plotly Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Plotly Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Plotly Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Plotly Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Matplotlib Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Matplotlib Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Matplotlib Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Matplotlib Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Matplotlib Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Matplotlib Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Matplotlib Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Matplotlib Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Seaborn Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Seaborn Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Seaborn Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Seaborn Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Seaborn Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Seaborn Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Seaborn Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "Seaborn Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "OpenCV Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "OpenCV Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "OpenCV Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "OpenCV Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "OpenCV Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "OpenCV Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "OpenCV Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "OpenCV Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "spaCy Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "spaCy Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "spaCy Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "spaCy Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "spaCy Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "spaCy Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "spaCy Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "spaCy Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "NLTK Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "NLTK Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "NLTK Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "NLTK Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "NLTK Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "NLTK Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "NLTK Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "NLTK Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "LangChain Fundamentals",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "LangChain Implementation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "LangChain Testing",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "LangChain Performance Tuning",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "LangChain Security",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "LangChain Automation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "LangChain Production Operations",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "LangChain Documentation",
+    "category": "Python Ecosystem",
+    "aliases": []
+  },
+  {
+    "name": "React Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "React Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "React Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "React Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "React Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "React Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "React Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "React Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Vue Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Vue Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Vue Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Vue Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Vue Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Vue Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Vue Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Vue Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Angular Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Angular Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Angular Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Angular Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Angular Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Angular Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Angular Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Angular Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Node.js Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Node.js Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Node.js Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Node.js Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Node.js Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Node.js Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Node.js Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Node.js Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Express Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Express Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Express Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Express Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Express Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Express Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Express Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Express Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Next.js Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Next.js Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Next.js Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Next.js Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Next.js Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Next.js Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Next.js Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Next.js Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Svelte Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Svelte Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Svelte Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Svelte Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Svelte Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Svelte Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Svelte Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Svelte Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "REST APIs Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "REST APIs Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "REST APIs Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "REST APIs Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "REST APIs Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "REST APIs Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "REST APIs Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "REST APIs Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "GraphQL Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "GraphQL Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "GraphQL Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "GraphQL Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "GraphQL Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "GraphQL Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "GraphQL Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "GraphQL Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "WebSockets Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "WebSockets Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "WebSockets Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "WebSockets Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "WebSockets Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "WebSockets Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "WebSockets Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "WebSockets Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Responsive Design Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Responsive Design Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Responsive Design Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Responsive Design Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Responsive Design Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Responsive Design Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Responsive Design Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Responsive Design Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Accessibility Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Accessibility Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Accessibility Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Accessibility Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Accessibility Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Accessibility Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Accessibility Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Accessibility Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Web Performance Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Web Performance Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Web Performance Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Web Performance Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Web Performance Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Web Performance Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Web Performance Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Web Performance Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "API Design Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "API Design Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "API Design Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "API Design Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "API Design Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "API Design Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "API Design Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "API Design Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Authentication Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Authentication Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Authentication Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Authentication Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Authentication Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Authentication Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Authentication Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Authentication Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "OAuth Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "OAuth Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "OAuth Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "OAuth Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "OAuth Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "OAuth Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "OAuth Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "OAuth Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "JSON Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "JSON Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "JSON Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "JSON Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "JSON Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "JSON Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "JSON Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "JSON Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "HTTP Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "HTTP Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "HTTP Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "HTTP Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "HTTP Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "HTTP Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "HTTP Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "HTTP Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "CSS Grid Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "CSS Grid Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "CSS Grid Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "CSS Grid Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "CSS Grid Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "CSS Grid Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "CSS Grid Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "CSS Grid Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Tailwind CSS Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Tailwind CSS Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Tailwind CSS Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Tailwind CSS Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Tailwind CSS Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Tailwind CSS Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Tailwind CSS Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Tailwind CSS Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Bootstrap Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Bootstrap Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Bootstrap Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Bootstrap Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Bootstrap Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Bootstrap Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Bootstrap Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Bootstrap Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Figma Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Figma Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Figma Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Figma Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Figma Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Figma Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Figma Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Figma Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Design Systems Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Design Systems Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Design Systems Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Design Systems Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Design Systems Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Design Systems Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Design Systems Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Design Systems Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "State Management Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "State Management Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "State Management Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "State Management Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "State Management Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "State Management Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "State Management Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "State Management Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Progressive Web Apps Fundamentals",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Progressive Web Apps Implementation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Progressive Web Apps Testing",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Progressive Web Apps Performance Tuning",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Progressive Web Apps Security",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Progressive Web Apps Automation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Progressive Web Apps Production Operations",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "Progressive Web Apps Documentation",
+    "category": "Web Development",
+    "aliases": []
+  },
+  {
+    "name": "PostgreSQL Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "PostgreSQL Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "PostgreSQL Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "PostgreSQL Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "PostgreSQL Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "PostgreSQL Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "PostgreSQL Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "PostgreSQL Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MySQL Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MySQL Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MySQL Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MySQL Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MySQL Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MySQL Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MySQL Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MySQL Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "SQLite Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "SQLite Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "SQLite Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "SQLite Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "SQLite Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "SQLite Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "SQLite Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "SQLite Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MongoDB Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MongoDB Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MongoDB Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MongoDB Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MongoDB Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MongoDB Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MongoDB Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "MongoDB Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Redis Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Redis Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Redis Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Redis Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Redis Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Redis Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Redis Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Redis Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Elasticsearch Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Elasticsearch Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Elasticsearch Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Elasticsearch Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Elasticsearch Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Elasticsearch Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Elasticsearch Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Elasticsearch Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "DynamoDB Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "DynamoDB Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "DynamoDB Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "DynamoDB Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "DynamoDB Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "DynamoDB Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "DynamoDB Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "DynamoDB Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Snowflake Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Snowflake Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Snowflake Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Snowflake Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Snowflake Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Snowflake Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Snowflake Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Snowflake Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "BigQuery Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "BigQuery Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "BigQuery Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "BigQuery Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "BigQuery Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "BigQuery Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "BigQuery Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "BigQuery Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Oracle Database Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Oracle Database Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Oracle Database Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Oracle Database Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Oracle Database Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Oracle Database Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Oracle Database Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Oracle Database Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Microsoft SQL Server Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Microsoft SQL Server Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Microsoft SQL Server Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Microsoft SQL Server Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Microsoft SQL Server Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Microsoft SQL Server Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Microsoft SQL Server Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Microsoft SQL Server Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Cassandra Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Cassandra Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Cassandra Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Cassandra Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Cassandra Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Cassandra Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Cassandra Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Cassandra Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Neo4j Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Neo4j Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Neo4j Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Neo4j Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Neo4j Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Neo4j Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Neo4j Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Neo4j Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Design Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Design Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Design Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Design Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Design Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Design Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Design Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Design Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Query Optimization Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Query Optimization Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Query Optimization Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Query Optimization Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Query Optimization Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Query Optimization Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Query Optimization Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Query Optimization Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Modeling Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Modeling Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Modeling Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Modeling Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Modeling Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Modeling Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Modeling Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Modeling Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Caching Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Caching Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Caching Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Caching Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Caching Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Caching Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Caching Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Caching Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Migration Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Migration Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Migration Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Migration Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Migration Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Migration Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Migration Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Data Migration Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Backup Recovery Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Backup Recovery Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Backup Recovery Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Backup Recovery Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Backup Recovery Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Backup Recovery Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Backup Recovery Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Backup Recovery Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Security Fundamentals",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Security Implementation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Security Testing",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Security Performance Tuning",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Security Security",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Security Automation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Security Production Operations",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "Database Security Documentation",
+    "category": "Databases",
+    "aliases": []
+  },
+  {
+    "name": "AWS Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "AWS Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "AWS Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "AWS Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "AWS Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "AWS Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "AWS Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "AWS Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Azure Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Azure Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Azure Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Azure Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Azure Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Azure Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Azure Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Azure Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Google Cloud Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Google Cloud Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Google Cloud Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Google Cloud Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Google Cloud Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Google Cloud Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Google Cloud Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Google Cloud Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Docker Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Docker Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Docker Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Docker Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Docker Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Docker Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Docker Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Docker Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Kubernetes Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Kubernetes Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Kubernetes Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Kubernetes Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Kubernetes Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Kubernetes Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Kubernetes Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Kubernetes Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Terraform Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Terraform Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Terraform Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Terraform Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Terraform Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Terraform Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Terraform Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Terraform Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "CI/CD Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "CI/CD Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "CI/CD Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "CI/CD Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "CI/CD Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "CI/CD Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "CI/CD Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "CI/CD Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Git Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Git Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Git Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Git Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Git Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Git Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Git Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Git Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "GitHub Actions Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "GitHub Actions Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "GitHub Actions Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "GitHub Actions Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "GitHub Actions Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "GitHub Actions Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "GitHub Actions Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "GitHub Actions Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "GitLab CI Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "GitLab CI Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "GitLab CI Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "GitLab CI Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "GitLab CI Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "GitLab CI Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "GitLab CI Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "GitLab CI Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Jenkins Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Jenkins Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Jenkins Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Jenkins Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Jenkins Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Jenkins Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Jenkins Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Jenkins Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Linux Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Linux Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Linux Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Linux Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Linux Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Linux Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Linux Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Linux Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Networking Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Networking Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Networking Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Networking Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Networking Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Networking Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Networking Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Networking Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Monitoring Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Monitoring Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Monitoring Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Monitoring Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Monitoring Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Monitoring Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Monitoring Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Monitoring Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Logging Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Logging Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Logging Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Logging Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Logging Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Logging Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Logging Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Logging Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Infrastructure as Code Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Infrastructure as Code Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Infrastructure as Code Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Infrastructure as Code Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Infrastructure as Code Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Infrastructure as Code Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Infrastructure as Code Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Infrastructure as Code Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Nginx Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Nginx Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Nginx Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Nginx Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Nginx Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Nginx Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Nginx Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Nginx Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Apache Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Apache Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Apache Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Apache Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Apache Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Apache Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Apache Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Apache Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Load Balancing Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Load Balancing Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Load Balancing Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Load Balancing Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Load Balancing Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Load Balancing Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Load Balancing Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Load Balancing Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Serverless Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Serverless Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Serverless Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Serverless Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Serverless Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Serverless Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Serverless Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Serverless Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Cloud Computing Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Cloud Computing Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Cloud Computing Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Cloud Computing Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Cloud Computing Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Cloud Computing Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Cloud Computing Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Cloud Computing Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Cloud Security Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Cloud Security Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Cloud Security Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Cloud Security Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Cloud Security Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Cloud Security Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Cloud Security Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Cloud Security Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Ansible Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Ansible Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Ansible Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Ansible Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Ansible Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Ansible Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Ansible Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Ansible Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Helm Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Helm Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Helm Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Helm Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Helm Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Helm Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Helm Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Helm Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Argo CD Fundamentals",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Argo CD Implementation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Argo CD Testing",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Argo CD Performance Tuning",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Argo CD Security",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Argo CD Automation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Argo CD Production Operations",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Argo CD Documentation",
+    "category": "Cloud & DevOps",
+    "aliases": []
+  },
+  {
+    "name": "Security Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Security Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Security Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Security Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Security Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Security Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Security Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Security Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "OWASP Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "OWASP Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "OWASP Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "OWASP Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "OWASP Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "OWASP Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "OWASP Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "OWASP Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Cryptography Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Cryptography Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Cryptography Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Cryptography Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Cryptography Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Cryptography Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Cryptography Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Cryptography Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SIEM Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SIEM Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SIEM Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SIEM Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SIEM Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SIEM Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SIEM Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SIEM Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Incident Response Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Incident Response Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Incident Response Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Incident Response Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Incident Response Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Incident Response Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Incident Response Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Incident Response Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Vulnerability Assessment Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Vulnerability Assessment Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Vulnerability Assessment Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Vulnerability Assessment Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Vulnerability Assessment Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Vulnerability Assessment Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Vulnerability Assessment Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Vulnerability Assessment Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Threat Modeling Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Threat Modeling Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Threat Modeling Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Threat Modeling Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Threat Modeling Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Threat Modeling Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Threat Modeling Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Threat Modeling Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Penetration Testing Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Penetration Testing Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Penetration Testing Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Penetration Testing Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Penetration Testing Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Penetration Testing Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Penetration Testing Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Penetration Testing Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Secure Coding Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Secure Coding Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Secure Coding Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Secure Coding Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Secure Coding Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Secure Coding Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Secure Coding Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Secure Coding Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Identity Access Management Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Identity Access Management Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Identity Access Management Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Identity Access Management Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Identity Access Management Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Identity Access Management Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Identity Access Management Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Identity Access Management Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Zero Trust Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Zero Trust Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Zero Trust Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Zero Trust Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Zero Trust Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Zero Trust Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Zero Trust Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Zero Trust Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Risk Assessment Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Risk Assessment Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Risk Assessment Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Risk Assessment Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Risk Assessment Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Risk Assessment Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Risk Assessment Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Risk Assessment Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Application Security Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Application Security Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Application Security Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Application Security Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Application Security Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Application Security Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Application Security Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Application Security Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Network Security Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Network Security Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Network Security Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Network Security Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Network Security Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Network Security Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Network Security Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Network Security Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Security Auditing Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Security Auditing Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Security Auditing Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Security Auditing Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Security Auditing Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Security Auditing Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Security Auditing Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Security Auditing Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Compliance Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Compliance Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Compliance Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Compliance Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Compliance Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Compliance Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Compliance Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Compliance Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "GDPR Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "GDPR Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "GDPR Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "GDPR Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "GDPR Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "GDPR Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "GDPR Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "GDPR Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "ISO 27001 Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "ISO 27001 Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "ISO 27001 Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "ISO 27001 Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "ISO 27001 Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "ISO 27001 Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "ISO 27001 Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "ISO 27001 Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SOC 2 Fundamentals",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SOC 2 Implementation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SOC 2 Testing",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SOC 2 Performance Tuning",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SOC 2 Security",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SOC 2 Automation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SOC 2 Production Operations",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "SOC 2 Documentation",
+    "category": "Security",
+    "aliases": []
+  },
+  {
+    "name": "Communication Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Communication Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Communication Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Communication Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Communication Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Communication Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Communication Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Communication Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Technical Writing Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Technical Writing Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Technical Writing Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Technical Writing Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Technical Writing Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Technical Writing Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Technical Writing Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Technical Writing Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Agile Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Agile Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Agile Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Agile Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Agile Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Agile Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Agile Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Agile Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Scrum Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Scrum Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Scrum Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Scrum Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Scrum Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Scrum Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Scrum Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Scrum Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Project Management Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Project Management Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Project Management Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Project Management Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Project Management Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Project Management Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Project Management Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Project Management Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Stakeholder Management Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Stakeholder Management Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Stakeholder Management Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Stakeholder Management Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Stakeholder Management Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Stakeholder Management Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Stakeholder Management Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Stakeholder Management Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Requirements Analysis Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Requirements Analysis Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Requirements Analysis Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Requirements Analysis Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Requirements Analysis Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Requirements Analysis Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Requirements Analysis Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Requirements Analysis Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "User Research Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "User Research Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "User Research Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "User Research Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "User Research Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "User Research Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "User Research Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "User Research Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Problem Solving Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Problem Solving Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Problem Solving Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Problem Solving Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Problem Solving Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Problem Solving Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Problem Solving Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Problem Solving Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Code Review Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Code Review Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Code Review Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Code Review Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Code Review Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Code Review Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Code Review Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Code Review Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Testing Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Testing Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Testing Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Testing Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Testing Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Testing Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Testing Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Testing Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Debugging Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Debugging Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Debugging Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Debugging Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Debugging Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Debugging Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Debugging Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Debugging Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Documentation Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Documentation Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Documentation Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Documentation Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Documentation Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Documentation Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Documentation Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Documentation Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Leadership Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Leadership Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Leadership Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Leadership Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Leadership Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Leadership Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Leadership Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Leadership Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Mentoring Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Mentoring Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Mentoring Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Mentoring Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Mentoring Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Mentoring Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Mentoring Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Mentoring Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Presentation Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Presentation Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Presentation Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Presentation Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Presentation Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Presentation Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Presentation Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Presentation Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Collaboration Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Collaboration Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Collaboration Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Collaboration Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Collaboration Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Collaboration Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Collaboration Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Collaboration Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Time Management Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Time Management Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Time Management Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Time Management Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Time Management Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Time Management Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Time Management Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Time Management Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Product Strategy Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Product Strategy Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Product Strategy Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Product Strategy Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Product Strategy Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Product Strategy Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Product Strategy Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Product Strategy Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Quality Assurance Fundamentals",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Quality Assurance Implementation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Quality Assurance Testing",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Quality Assurance Performance Tuning",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Quality Assurance Security",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Quality Assurance Automation",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Quality Assurance Production Operations",
+    "category": "Product & Professional",
+    "aliases": []
+  },
+  {
+    "name": "Quality Assurance Documentation",
+    "category": "Product & Professional",
+    "aliases": []
+  }
+]

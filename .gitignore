@@ -1,0 +1,7 @@
+.venv/
+.buildenv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.log
+exports/*.csv
